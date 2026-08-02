@@ -2,7 +2,7 @@
 
 **Full-Stack Web Developer | React & Next.js Ecosystem**
 
-I am a software engineering student from Pakistan and a full-stack developer who loves building fast, responsive, and secure web applications. I specialize in the MERN stack and Next.js, and I am actively building in public and taking on freelance projects.
+I am a software engineering student from Pakistan and a full-stack developer who loves building fast, responsive, and secure web applications. I specialize in the MERN stack and Next.js, and I am actively building in public and taking on freelance projects.\
 I am currently focused on engineering full-stack portfolio applications and architecture clones to solve real-world problems and strengthen my practical expertise.
 
 ### 🚀 What I'm Working On (Portfolio Projects)
