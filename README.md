@@ -3,7 +3,7 @@
 **Full-Stack Web Developer | React & Next.js Ecosystem**
 
 I am a software engineering student from Pakistan and a full-stack developer who loves building fast, responsive, and secure web applications. I specialize in the MERN stack and Next.js, and I am actively building in public and taking on freelance projects.
-After learning Web Development, I am currently building portfolio projects and some clones to strengthen my practical knowledge.
+I am currently focused on engineering full-stack portfolio applications and architecture clones to solve real-world problems and strengthen my practical expertise.
 
 ### 🚀 What I'm Working On (Portfolio Projects)
 - **Gift Me A Chai:** A full-stack web application featuring secure user authentication (Auth.js), robust database management (Mongoose/MongoDB), and integrated payment processing via Safepay.
@@ -13,22 +13,31 @@ After learning Web Development, I am currently building portfolio projects and s
 ### 💻 Tech Stack
 
 **Frontend & Design**
+
+<div align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+</div>
 <br>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 
 **Backend & Database**
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
+</div>
 <br>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
 
 **Tools & Hosting**
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=DigitalOcean&logoColor=white" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+</div>
 <br>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=DigitalOcean&logoColor=white" />
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
 
 ### 📈 GitHub Stats
 
