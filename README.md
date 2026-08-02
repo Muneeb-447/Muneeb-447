@@ -11,16 +11,29 @@ After learning Web Development, I am currently building portfolio projects and s
 - **Currently Learning:** Deepening my knowledge in serverless architectures, Next.js App Router, and dynamic UI animations.
 
 ### 💻 Tech Stack
-- **Frontend:** React, Next.js, Tailwind CSS
-- **Backend:** Node.js, Express, Next.js Route Handlers/Server Actions
-- **Database & Cloud:** MongoDB, Mongoose, Vercel, Render
-- **Tools:** Git, VS Code, Postman
+
+**Frontend & Design**
+<br>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+
+**Backend & Database**
+<br>
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
+
+**Tools & Hosting**
+<br>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=DigitalOcean&logoColor=white" />
+<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
 
 ### 📈 GitHub Stats
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muneeb-447&show_icons=true&theme=radical" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muneeb-447&layout=compact&theme=radical" height="150" alt="Top Languages" />
-</div>
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muneeb-447&show_icons=true&theme=radical)](https://github.com/Muneeb-447)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muneeb-447&layout=compact&theme=radical)](https://github.com/Muneeb-447)
 
 ### 📫 Let's Connect
 - **Email:** hello.muneeb.dev@gmail.com
